@@ -1,0 +1,102 @@
+We verify that 432 divided by 16 is 27. 16 times 20 is 320, and 16 times 7 is 112. Adding 320 and 112 gives 432. The quotient is therefore 27.
+<|endoftext|>
+Rounding 1689 up to 1690 gives 1690 plus 8945 equals 10635. Correcting by subtracting the overshoot of 1, the true sum is 10634.
+<|endoftext|>
+How much is 498 added to 1545? Performing the calculation column by column, the answer is 2043. Indeed, 2043 minus 1545 gives 498.
+<|endoftext|>
+626 times 5 can be found from 626 times 4. That product is 2504. Adding 626 once more: 2504 plus 626 equals 3130.
+<|endoftext|>
+Starting with 7369 and removing 4837: we break 4837 into 4000 and 837. First, 7369 minus 4000 gives 3369. Then, 3369 minus 837 leaves 2532.
+<|endoftext|>
+When 15760 is divided by 22, the quotient is 716 and the remainder is 8. Check: 22 times 716 is 15752, and 15752 plus 8 equals 15760.
+<|endoftext|>
+One way to compare 13406 and 12166 is to subtract: 13406 minus 12166 equals 1240. Since the result is positive, 13406 is greater.
+<|endoftext|>
+Starting with 5645 and removing 4955: we break 4955 into 4000 and 955. First, 5645 minus 4000 gives 1645. Then, 1645 minus 955 leaves 690.
+<|endoftext|>
+By the division algorithm, 33119 equals 60 times 551 plus 59. That is, 33060 plus 59 equals 33119. The quotient is 551 and the remainder is 59.
+<|endoftext|>
+A useful shortcut for 310 times 82: first compute 310 times 80 to get 24800. 82 exceeds 80 by 2, so we add 2 times 310, that is 620. The total is 25420.
+<|endoftext|>
+To multiply 206 by 92, we treat 92 as 90 plus 2. Multiplying 206 by 2 gives 412, and multiplying 206 by 90 gives 18540.
+Adding the partial products 412 and 18540 together, the result is 18952.
+<|endoftext|>
+We estimate 3237 divided by 39 as roughly 80. That covers 3120 of the 3237. The shortfall is 117, which is 3 more groups of 39. So the quotient is 83.
+<|endoftext|>
+To subtract 5217 from 7438, we break 5217 into 5000 and 217. First, 7438 minus 5000 gives 2438. Then, 2438 minus 217 gives 2221.
+<|endoftext|>
+Starting with 5830 and removing 1726: we break 1726 into 1000 and 726. First, 5830 minus 1000 gives 4830. Then, 4830 minus 726 leaves 4104.
+<|endoftext|>
+We verify that 14691 divided by 83 is 177. 83 times 100 is 8300, and 83 times 77 is 6391. Adding 8300 and 6391 gives 14691. The quotient is therefore 177.
+<|endoftext|>
+At 398 pages per chapter across 36 chapters, the total page count is 398 times 36. Breaking this down: 398 times 6 is 2388, and 398 times 30 is 11940. The book therefore has 14328 pages.
+<|endoftext|>
+No detailed calculation is needed: 30031 contains 5 digits, while 7341 contains only 4. A 5-digit positive integer always exceeds a 4-digit one. The larger number is 30031.
+<|endoftext|>
+To subtract 442 from 1094, we split 442 into 400 and 42. First, 1094 minus 400 gives 694. Then 694 minus 42 gives 652.
+<|endoftext|>
+Comparing 27879 and 85919 in terms of scale: 85919 is more than double 27879. The gap between them, 85919 minus 27879, is 58040.
+<|endoftext|>
+The larger of 60152 and 18736 is 60152. We can verify: 60152 minus 18736 equals 41416, a positive difference.
+<|endoftext|>
+Given a starting value of 9207, we reduce by 8840. Decomposing 8840 as 8000 plus 840: 9207 minus 8000 equals 1207, and 1207 minus 840 gives 367.
+<|endoftext|>
+City A has a population of 4593 and City B has 3266. Computing 4593 minus 3266 gives 1327. The more populous city has 4593 residents.
+<|endoftext|>
+781 and 1806, taken together, amount to 2587. Reversing the operation, 2587 minus 781 returns 1806, as expected.
+<|endoftext|>
+Placing 59 and 58 on a number line, their midpoint is near 58. 59 is to the right of this midpoint, 58 to the left. The greater value is 59, with a gap of 1.
+<|endoftext|>
+Consider the product of 267 and 72. We begin by multiplying 267 by 2, the units digit of 72, which gives 534. Next, we multiply 267 by 70, producing 18690. Combining these partial products, 534 and 18690 sum to 19224.
+<|endoftext|>
+First, 70 times 770 gives 53900. The difference 53943 minus 53900 is 43. Since 43 is smaller than the divisor 70, we are done: quotient 770, remainder 43.
+<|endoftext|>
+171 times 60 equals 10260. We can check: 10260 divided by 60 returns 171.
+<|endoftext|>
+Between 619 and 208, the answer is 619. This is because 619 minus 208 is 411, meaning 619 exceeds 208 by that amount.
+<|endoftext|>
+Multiplying 633 by 27: we split 27 into its tens component 20 and its units component 7. The first partial product is 633 times 7, or 4431. The second partial product is 633 times 20, or 12660. Their sum, 4431 plus 12660, is 17091.
+<|endoftext|>
+To compute 986 times 69, we handle each digit of 69 separately. The units digit 9 times 986 gives 8874. The tens digit 6, representing 60, times 986 gives 59160. Adding 8874 and 59160 produces 68034.
+<|endoftext|>
+Imagine two quantities, 1842 and 5957, that must be combined. We split 1842 into 1000 and 842. First, 5957 plus 1000 equals 6957. Adding 842 yields 7799.
+<|endoftext|>
+To add 3956 and 9305, round 3956 up to 3960. 3960 plus 9305 is 13265. Since we added 4 too many, subtract 4 to get the exact sum: 13261.
+<|endoftext|>
+53584 divided by 64 gives 837 remainder 16. To verify: 837 times 64 is 53568, plus 16 recovers 53584.
+<|endoftext|>
+We compare 9645 and 7932 by subtraction. 9645 minus 7932 equals 1713, which is positive, confirming 9645 as the larger value.
+<|endoftext|>
+Applying the division algorithm to 67299 and 95: we write 67299 = 95 times 708 + 39. Since 0 is at most 39 which is less than 95, the representation is valid.
+<|endoftext|>
+Before computing 931 times 68 exactly, a quick estimate: 931 is close to 930, and 930 times 68 is 63240. Now precisely: 931 times 8 is 7448, 931 times 60 is 55860, and 7448 plus 55860 gives 63308.
+<|endoftext|>
+To add 5549 and 354, we split 354 into 300 and 54. First, 5549 plus 300 gives 5849. Then 5849 plus 54 gives 5903.
+<|endoftext|>
+What is 245 multiplied by 77? We break the problem into two parts. First, 245 times 7 equals 1715. Second, 245 times 70 equals 17150. The final product is 1715 plus 17150, which is 18865.
+<|endoftext|>
+To subtract 74 from 1114, we break 74 into 70 and 4. First, 1114 minus 70 gives 1044. Then, 1044 minus 4 gives 1040.
+<|endoftext|>
+Before computing 253 times 37 exactly, a quick estimate: 253 is close to 250, and 250 times 37 is 9250. Now precisely: 253 times 7 is 1771, 253 times 30 is 7590, and 1771 plus 7590 gives 9361.
+<|endoftext|>
+By the division algorithm, 44460 equals 75 times 592 plus 60. That is, 44400 plus 60 equals 44460. The quotient is 592 and the remainder is 60.
+<|endoftext|>
+We can view 1598 as a combination of 1000 and 598. First, we increase 7072 by 1000 to reach 8072, then we incorporate the last 598 to arrive at 8670.
+<|endoftext|>
+Consider the product of 488 and 95. We begin by multiplying 488 by 5, the units digit of 95, which gives 2440. Next, we multiply 488 by 90, producing 43920. Combining these partial products, 2440 and 43920 sum to 46360.
+<|endoftext|>
+To add 6606 and 5569, round 6606 up to 6610. 6610 plus 5569 is 12179. Since we added 4 too many, subtract 4 to get the exact sum: 12175.
+<|endoftext|>
+3126 plus 8796 equals 11922. We can verify: subtracting 3126 from 11922 gives 8796, confirming the result.
+<|endoftext|>
+Before computing 197 times 37 exactly, a quick estimate: 197 is close to 200, and 200 times 37 is 7400. Now precisely: 197 times 7 is 1379, 197 times 30 is 5910, and 1379 plus 5910 gives 7289.
+<|endoftext|>
+To multiply 837 by 72, we treat 72 as 70 plus 2. Multiplying 837 by 2 gives 1674, and multiplying 837 by 70 gives 58590.
+Adding the partial products 1674 and 58590 together, the result is 60264.
+<|endoftext|>
+Comparing 270 and 516 in terms of scale: 516 is roughly one and a half times 270. The gap between them, 516 minus 270, is 246.
+<|endoftext|>
+Upon subtracting 490 from 6580, one arrives at 6090. The reverse operation confirms: 6090 plus 490 is 6580.
+<|endoftext|>
+The answer to 6406 plus 4355 is 10761. To check, note that 10761 minus 4355 returns us to 6406.
+<|endoftext|>

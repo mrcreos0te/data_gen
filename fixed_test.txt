@@ -1,0 +1,403 @@
+A value of 429 is increased by 75 percent. The increase itself is 75 percent of 429, which is 429 times 75/100. Adding this increase to the original value of 429 gives a result of 750.75.
+<|endoftext|>
+4554 divided by 33: 33 times 100 is 3300; 33 times 38 is 1254. Together these sum to 3300 plus 1254 = 4554, confirming the quotient is 138.
+<|endoftext|>
+To find the square root of 289, we recognise that 289 is a perfect square. 17 times 17 is 289, so the square root is 17.
+<|endoftext|>
+The least common multiple of 74 and 17 is calculated via their greatest common divisor. Applying the Euclidean algorithm: 74 divided by 17 gives 4 remainder 6; 17 divided by 6 gives 2 remainder 5; 6 divided by 5 gives 1 remainder 1. The greatest common divisor is 1. Using the formula LCM = a times b divided by GCD, we get 74 times 17 is 1258, and 1258 divided by 1 is 1258.
+<|endoftext|>
+A value of 1275 is decreased by 75 percent. The decrease is 75 percent of 1275, computed as 1275 times 75/100. Subtracting this from 1275 gives 318.75.
+<|endoftext|>
+Operating at 40 units per hour, a production line runs for 5 hours and manufactures 200 units in total. Of these, 10 percent fail inspection, accounting for 20 defective units. The remaining 180 units pass quality control.
+<|endoftext|>
+Consider the sequence 3, 6, 12, 24. Dividing any term by the one before it yields 2, so this is a geometric sequence with common ratio 2. The next term is 24 times 2, which equals 48.
+<|endoftext|>
+Having found that 581 - 285 equals 296, we add 32 to arrive at 328.
+<|endoftext|>
+We verify that 45936 divided by 48 is 957. 48 times 900 is 43200, and 48 times 57 is 2736. Adding 43200 and 2736 gives 45936. The quotient is therefore 957.
+<|endoftext|>
+Consider the two time intervals 9 hours and 29 minutes and 22 minutes. To add them, we work in minutes. 9 hours and 29 minutes is 569 minutes; 22 minutes is 22 minutes. The adding gives 591 minutes, which corresponds to 9 hours and 51 minutes.
+<|endoftext|>
+We verify that 15438 divided by 93 is 166. 93 times 100 is 9300, and 93 times 66 is 6138. Adding 9300 and 6138 gives 15438. The quotient is therefore 166.
+<|endoftext|>
+If 10 notebooks cost 30 dollars, we find the unit cost by dividing: 30 divided by 10 equals 3 dollars per notebook. Scaling up to 18 notebooks, we multiply 3 by 18 to get 54 dollars.
+<|endoftext|>
+What is 495 multiplied by 89? We break the problem into two parts. First, 495 times 9 equals 4455. Second, 495 times 80 equals 39600. The final product is 4455 plus 39600, which is 44055.
+<|endoftext|>
+To find 196 after a 15 percent reduction, we apply a scaling factor of 85/100. The product 196 times 85/100 equals 166.60.
+<|endoftext|>
+The relationship between quantity and cost is proportional: 8 apples cost 24 dollars. The unit rate is 24 divided by 8, which is 3 dollars per apple. For 34 apples, the total cost is 34 times 3, giving 102 dollars.
+<|endoftext|>
+How many ways can 8 distinct objects be arranged in a row? The number of such arrangements is 8 factorial. Computing: 8 times 7 times 6 times 5 times 4 times 3 times 2 times 1 equals 40320. There are therefore 40320 possible arrangements.
+<|endoftext|>
+What is 2/3 minus 1/4? Converting both to denominator 12: 8/12 minus 3/12. The numerator difference is 5, giving 5/12 = 5/12.
+<|endoftext|>
+A bag contains 4 red and 4 blue and 5 green marbles, giving 13 marbles in total.
+If one marble is drawn at random, the probability of selecting a red marble is 4 divided by 13, which simplifies to 4/13. There is therefore a 30.77 percent chance of drawing a red marble.
+<|endoftext|>
+429 + 159 is 588. 588 plus 270 gives 858.
+<|endoftext|>
+876 and 273 are subtracted, yielding 603. This result is then increased by 180, giving 783.
+<|endoftext|>
+To divide 6688 by 88, we split the work. 88 times 70 equals 6160. The remaining 528 divided by 88 is 6. Adding the parts, the quotient is 70 plus 6, which is 76.
+<|endoftext|>
+Given that 7 apples cost 7 dollars, the cost of 20 apples is found by proportion. The multiplier is 20 divided by 7. Applying this multiplier to 7 yields 20 dollars.
+<|endoftext|>
+An unknown value, after being raised by 12 and scaled by 5, equals 200. We undo the scaling first: 200 divided by 5 is 40. We then undo the addition: 40 minus 12 equals 28. The original value is 28.
+<|endoftext|>
+When 163 is subtracted from 2979, the result is 2816.
+<|endoftext|>
+The square root of 625: we ask which number, when multiplied by itself, gives 625. The answer is 25, because 25 squared is 625.
+<|endoftext|>
+35916 divided by 41: 41 times 800 is 32800; 41 times 76 is 3116. Together these sum to 32800 plus 3116 = 35916, confirming the quotient is 876.
+<|endoftext|>
+The difference between 5153 and 1800 is 5153 minus 1800, which equals 3353.
+<|endoftext|>
+We start with 917 and apply a 10 percent increase. The multiplying factor is 1 plus 10/100, which equals 110/100. Applying this factor to 917 gives 1008.70.
+<|endoftext|>
+Increasing 162 by 60 percent: we scale 162 by a factor of 160/100, arriving at 259.20.
+<|endoftext|>
+A fair die with 8 faces numbered 1 to 8 is rolled once. The probability of obtaining a result of 4 or lower is 4 divided by 8, since 4 of the 8 equally-likely outcomes satisfy the condition. This simplifies to 1/2, or 50 percent.
+<|endoftext|>
+Two durations, 4 hours and 27 minutes and 4 hours and 26 minutes, are added. In minutes: 267 plus 266 = 533. Converted back to hours and minutes, the result is 8 hours and 53 minutes.
+<|endoftext|>
+What is 299 times 50? The product is 14950.
+<|endoftext|>
+Starting from 1367, we apply two successive percentage changes. First, a 30 percent decrease brings the value to 956.90. Next, a 30 percent increase is applied to 956.90, scaling it by 130/100. The result is 1243.97.
+<|endoftext|>
+We check: 46 times 6 equals 276. 46 goes into 276 exactly 6 times.
+<|endoftext|>
+The area of a triangle with base 89 and height 90 is calculated as one half of base times height. One half of 89 times 90 is one half of 8010, which equals 4005 square units.
+<|endoftext|>
+Operating at 70 units per hour, a production line runs for 6 hours and manufactures 420 units in total. Of these, 20 percent fail inspection, accounting for 84 defective units. The remaining 336 units pass quality control.
+<|endoftext|>
+We compute 523 - 125 to obtain 398. Next, add 311 to reach 709.
+<|endoftext|>
+The difference of 10 hours and 47 minutes and 2 hours and 32 minutes is 8 hours and 15 minutes. Working in minutes: 647 minus 152 = 495, and 495 minutes converts to 8 hours and 15 minutes.
+<|endoftext|>
+Rounding 7029 to the nearest hundred gives 7000. Adding 1058 to this estimate: 7000 plus 1058 is 8058.
+<|endoftext|>
+2208 divided by 96: 96 times 20 is 1920; 96 times 3 is 288. Together these sum to 1920 plus 288 = 2208, confirming the quotient is 23.
+<|endoftext|>
+Subtracting 533 from 9521 gives a difference of 8988.
+<|endoftext|>
+Applying a 60 percent increase to 776 is equivalent to scaling by a factor of 160/100. Computing 776 times 160/100 gives 1241.60.
+<|endoftext|>
+The relationship between quantity and cost is proportional: 5 kilograms of flour cost 2.50 dollars. The unit rate is 2.50 divided by 5, which is 0.50 dollars per kilogram of flour. For 18 kilograms of flour, the total cost is 18 times 0.50, giving 9 dollars.
+<|endoftext|>
+Which is greater, 60410 or 43140? Examining the two values, 60410 exceeds 43140 by 17270, so 60410 is the greater number.
+<|endoftext|>
+Consider arranging 6 distinct items on a shelf. There are 6 choices for the first position, 5 for the second, and so on down to 1 for the last. Multiplying these choices together, 6 times 5 times 4 times 3 times 2 times 1, gives 720 possible arrangements.
+<|endoftext|>
+What is the greatest common divisor of 55 and 59? Applying the Euclidean algorithm: 59 divided by 55 gives 1 remainder 4; 55 divided by 4 gives 13 remainder 3; 4 divided by 3 gives 1 remainder 1. The greatest common divisor is 1.
+<|endoftext|>
+We are asked to identify the greater of 27222 and 35868. Since 35868 exceeds 27222, the answer is 35868.
+<|endoftext|>
+If 4 pencils cost 8 cents, we find the unit cost by dividing: 8 divided by 4 equals 2 cents per pencil. Scaling up to 10 pencils, we multiply 2 by 10 to get 20 cents.
+<|endoftext|>
+To find 7 hours and 33 minutes plus 7 minutes, we convert each duration to minutes and add directly. 453 plus 7 gives 460 minutes, equivalent to 7 hours and 40 minutes.
+<|endoftext|>
+Starting with 19 cards and adding 26 more gives a total of 45. After 2 cards are given away, the final count is 45 minus 2, which is 43 cards.
+<|endoftext|>
+17 tiles cost 42.50 dollars. This follows from the known rate of 20 dollars for 8 tiles: scaling by 17/8 gives 42.50 dollars.
+<|endoftext|>
+A jar contains 11 marbles: 8 red and 2 blue and 1 green. One marble is selected without looking. The chance of picking a red marble is 8/11, which simplifies to 8/11, equivalent to 72.73 percent.
+<|endoftext|>
+Consider the product of 867 and 58. We begin by multiplying 867 by 8, the units digit of 58, which gives 6936. Next, we multiply 867 by 50, producing 43350. Combining these partial products, 6936 and 43350 sum to 50286. The result is therefore 50286.
+<|endoftext|>
+To find 20 percent of 1669, we multiply 1669 by 20/100. The calculation 1669 times 20/100 gives 333.80.
+<|endoftext|>
+The fractions 3/6 and 1/6 are added by converting to denominator 6, giving 3/6 plus 1/6. The result 4/6 simplifies to 2/3.
+<|endoftext|>
+A jar contains 20 marbles: 10 red and 4 blue and 6 green. One marble is selected without looking. The chance of picking a red marble is 10/20, which simplifies to 1/2, equivalent to 50 percent.
+<|endoftext|>
+To compute 28 to the second power, we multiply 28 by itself: 28 times 28 is 784.
+<|endoftext|>
+The sum of 48 minutes and 8 hours and 41 minutes is 9 hours and 29 minutes. Working in minutes: 48 plus 521 = 569, and 569 minutes converts to 9 hours and 29 minutes.
+<|endoftext|>
+To multiply 372 by 93, we treat 93 as 90 plus 3. Multiplying 372 by 3 gives 1116, and multiplying 372 by 90 gives 33480. Adding the partial products 1116 and 33480 together, the result is 34596.
+<|endoftext|>
+The square of 12 is found by multiplying 12 by itself. The product is 144.
+<|endoftext|>
+A number is divided by 5 and then 10 is added, producing 15. Subtracting 10 from 15 gives 5. Multiplying 5 by 5 recovers the original number, which is 25.
+<|endoftext|>
+6 cubed means 6 multiplied by itself three times: 6 times 6 times 6. The result is 216.
+<|endoftext|>
+To divide 47000 by 50, we split the work. 50 times 900 equals 45000. The remaining 2000 divided by 50 is 40. Adding the parts, the quotient is 900 plus 40, which is 940.
+<|endoftext|>
+A vehicle travels at a constant speed of 116 kilometres per hour for 5 hours and 45 minutes. The distance covered is speed multiplied by time: 116 times 23/4 (since 345 minutes is 23/4 of an hour). The total distance travelled is therefore 667 kilometres.
+<|endoftext|>
+What is 906 multiplied by 23? We break the problem into two parts. First, 906 times 3 equals 2718. Second, 906 times 20 equals 18120. The final product is 2718 plus 18120, which is 20838.
+<|endoftext|>
+We compute 416 + 30 to obtain 446. Proceeding further, multiply by 40 to reach 17840.
+<|endoftext|>
+Rounding 9309 to the nearest hundred gives 9300. Adding 705 to this estimate: 9300 plus 705 is 10005.
+<|endoftext|>
+Consider the product of 514 and 56. We begin by multiplying 514 by 6, the units digit of 56, which gives 3084. Next, we multiply 514 by 50, producing 25700.
+
+Combining these partial products, 3084 and 25700 sum to 28784. The result is therefore 28784.
+<|endoftext|>
+Multiplying 631 by 89: we split 89 into its tens component 80 and its units component 9. The first partial product is 631 times 9, or 5679. The second partial product is 631 times 80, or 50480. Their sum, 5679 plus 50480, is 56159.
+<|endoftext|>
+The Euclidean algorithm is applied to 47 and 109: 109 divided by 47 gives 2 remainder 15; 47 divided by 15 gives 3 remainder 2; 15 divided by 2 gives 7 remainder 1. The greatest common divisor is found to be 1.
+<|endoftext|>
+A number is increased by 18 and the result is then multiplied by 6, giving 204. To reverse this, we divide 204 by 6 to get 34. Subtracting 18 from 34 gives 16. The original number is 16.
+<|endoftext|>
+The least common multiple of 92 and 8 is 184. We derive this from their GCD: the Euclidean algorithm gives 92 divided by 8 gives 11 remainder 4; 8 divided by 4 gives 2 with remainder 0, so GCD = 4, and LCM = 92 times 8 divided by 4 = 184.
+<|endoftext|>
+A value of 1485 is decreased by 20 percent. The decrease is 20 percent of 1485, computed as 1485 times 20/100. Subtracting this from 1485 gives 1188.
+<|endoftext|>
+To find 3 hours and 41 minutes minus 13 minutes, we convert each duration to minutes and sub directly. 221 minus 13 gives 208 minutes, equivalent to 3 hours and 28 minutes.
+<|endoftext|>
+Starting with 4181 and removing 1511, we are left with 2670.
+<|endoftext|>
+We wish to find the square root of 25. Since 5 times 5 equals 25, the square root of 25 is 5.
+<|endoftext|>
+We wish to estimate the sum 1083 plus 8740 by rounding each number to the nearest hundred before adding. 1083 rounded to the nearest hundred is 1100. 8740 rounded to the nearest hundred is 8700. Adding the rounded values, 1100 plus 8700 gives an estimate of 9800.
+<|endoftext|>
+The sum 2/4 plus 4/5 is computed as follows. We rewrite both fractions with denominator 20: 10/20 plus 16/20. The combined numerator is 26, so the sum is 26/20, simplified to 13/10.
+<|endoftext|>
+The product of 1/3 and 2/8 is 1/12. This comes from (1 times 2) over (3 times 8), which is 2/24, reduced to 1/12.
+<|endoftext|>
+The sum 1/3 plus 3/9 is computed as follows. We rewrite both fractions with denominator 9: 3/9 plus 3/9. The combined numerator is 6, so the sum is 6/9, simplified to 2/3.
+<|endoftext|>
+The product of 3/5 and 1/4 is 3/20. This comes from (3 times 1) over (5 times 4), which is 3/20, reduced to 3/20.
+<|endoftext|>
+The Euclidean algorithm finds the greatest common divisor of 108 and 70 as follows. 108 divided by 70 gives 1 remainder 38; 70 divided by 38 gives 1 remainder 32; 38 divided by 32 gives 1 remainder 6. The process terminates when the remainder reaches zero, leaving a greatest common divisor of 2.
+<|endoftext|>
+We are asked to identify the greater of 68755 and 29733. Since 68755 exceeds 29733, the answer is 68755.
+<|endoftext|>
+A value of 1169 is decreased by 10 percent. The decrease is 10 percent of 1169, computed as 1169 times 10/100. Subtracting this from 1169 gives 1052.10.
+<|endoftext|>
+Between 42482 and 74011, the larger value is 74011. It surpasses 42482 by a margin of 31529.
+<|endoftext|>
+To add 1/3 and 1/2, we first find a common denominator. The least common denominator of 3 and 2 is 6. Converting: 1/3 becomes 2/6, and 1/2 becomes 3/6. Adding the numerators, 2 plus 3 gives 5/6, which simplifies to 5/6.
+<|endoftext|>
+688 and 309 are added, yielding 997. This result is then increased by 288, giving 1285.
+<|endoftext|>
+Selecting 2 from 9 objects, order irrelevant: the combination is 72 divided by 2, which is 36. This accounts for the 2 ways each selection of 2 could have been ordered.
+<|endoftext|>
+Consider the two time intervals 5 hours and 7 minutes and 3 hours and 46 minutes. To sub them, we work in minutes. 5 hours and 7 minutes is 307 minutes; 3 hours and 46 minutes is 226 minutes. The subtracting gives 81 minutes, which corresponds to 1 hour and 21 minutes.
+<|endoftext|>
+723 and 322 are subtracted, yielding 401. This result is then increased by 311, giving 712.
+<|endoftext|>
+To divide 3481 by 59, we split the work. 59 times 50 equals 2950. The remaining 531 divided by 59 is 9. Adding the parts, the quotient is 50 plus 9, which is 59.
+<|endoftext|>
+632 + 90 gives 722; adding 460 then gives 1182.
+<|endoftext|>
+561 - 260 gives 301; subtracting 108 then gives 193.
+<|endoftext|>
+Let us work through this step by step. We add 485 and 2892. The value is therefore 3377.
+<|endoftext|>
+If 14 kilograms of flour cost 28 dollars, we find the unit cost by dividing: 28 divided by 14 equals 2 dollars per kilogram of flour. Scaling up to 42 kilograms of flour, we multiply 2 by 42 to get 84 dollars.
+<|endoftext|>
+The least common multiple of 61 and 16 is 976. We derive this from their GCD: the Euclidean algorithm gives 61 divided by 16 gives 3 remainder 13; 16 divided by 13 gives 1 remainder 3; 13 divided by 3 gives 4 remainder 1, so GCD = 1, and LCM = 61 times 16 divided by 1 = 976.
+<|endoftext|>
+A 40 percent reduction retains 60 percent of the original. 60 percent of 1814 is 1814 times 60/100, which equals 1088.40.
+<|endoftext|>
+A fair die with 8 faces numbered 1 to 8 is rolled once. The probability of obtaining a result of 3 or lower is 3 divided by 8, since 3 of the 8 equally-likely outcomes satisfy the condition. This simplifies to 3/8, or 37.5 percent.
+<|endoftext|>
+The square root of 16: we ask which number, when multiplied by itself, gives 16. The answer is 4, because 4 squared is 16.
+<|endoftext|>
+To find 1 hour and 59 minutes plus 14 minutes, we convert each duration to minutes and add directly. 119 plus 14 gives 133 minutes, equivalent to 2 hours and 13 minutes.
+<|endoftext|>
+We compute 907 + 324 to obtain 1231. We now subtract 620 to reach 611.
+<|endoftext|>
+The greatest common divisor of 62 and 72 is 2. This is confirmed by the Euclidean algorithm: 72 divided by 62 gives 1 remainder 10; 62 divided by 10 gives 6 remainder 2; 10 divided by 2 gives 5 with remainder 0, terminating with the value 2.
+<|endoftext|>
+To find 765 times 4, we perform the multiplication directly and obtain 3060.
+<|endoftext|>
+The product of 6/10 and 4/9 is 4/15. This comes from (6 times 4) over (10 times 9), which is 24/90, reduced to 4/15.
+<|endoftext|>
+What is the greatest common divisor of 74 and 117? Applying the Euclidean algorithm: 117 divided by 74 gives 1 remainder 43; 74 divided by 43 gives 1 remainder 31; 43 divided by 31 gives 1 remainder 12. The greatest common divisor is 1.
+<|endoftext|>
+Finding 75 percent of 159: the fraction 75/100 of 159 is computed as 159 multiplied by 75/100, which equals 119.25.
+<|endoftext|>
+To multiply 2/10 by 6/8, we multiply the numerators and multiply the denominators separately. 2 times 6 is 12, and 10 times 8 is 80. The product is therefore 12/80, which simplifies to 3/20.
+<|endoftext|>
+We are asked to find a specific numerical value. We add 9235 and 1379. Giving 10614.
+<|endoftext|>
+A 75 percent reduction retains 25 percent of the original. 25 percent of 1366 is 1366 times 25/100, which equals 341.50.
+<|endoftext|>
+When 330 and 1998 are combined by addition, the total comes to 2328.
+<|endoftext|>
+To divide 19180 by 28, we split the work. 28 times 600 equals 16800. The remaining 2380 divided by 28 is 85. Adding the parts, the quotient is 600 plus 85, which is 685.
+<|endoftext|>
+Suppose we wish to find the result of the following operation. We add 7050 and 4710. Thus arriving at 11760.
+<|endoftext|>
+To divide 39307 by 92: 92 times 427 = 39284. The remainder is 39307 minus 39284 = 23. Since 23 is smaller than 92, the division is complete: quotient 427, remainder 23.
+<|endoftext|>
+To find 217 after a 10 percent reduction, we apply a scaling factor of 90/100. The product 217 times 90/100 equals 195.30.
+<|endoftext|>
+We wish to estimate the sum 5478 plus 4599 by rounding each number to the nearest hundred before adding. 5478 rounded to the nearest hundred is 5500. 4599 rounded to the nearest hundred is 4600. Adding the rounded values, 5500 plus 4600 gives an estimate of 10100.
+<|endoftext|>
+26 cubed means 26 multiplied by itself three times: 26 times 26 times 26. The result is 17576.
+<|endoftext|>
+When 9920 and 1154 are combined by addition, the total comes to 11074.
+<|endoftext|>
+The difference 3/4 minus 4/6 is found by converting to a shared denominator of 12. This yields 9/12 minus 8/12, which equals 1/12.
+<|endoftext|>
+Consider the sequence 15, 75, 375, 1875. Dividing any term by the one before it yields 5, so this is a geometric sequence with common ratio 5. The next term is 1875 times 5, which equals 9375.
+<|endoftext|>
+The difference 2/4 minus 3/10 is found by converting to a shared denominator of 20. This yields 10/20 minus 6/20, which equals 1/5.
+<|endoftext|>
+245 + 638 is 883. 883 times 47 gives 41501.
+<|endoftext|>
+Consider the two time intervals 3 hours and 35 minutes and 6 hours and 50 minutes. To add them, we work in minutes. 3 hours and 35 minutes is 215 minutes; 6 hours and 50 minutes is 410 minutes. The adding gives 625 minutes, which corresponds to 10 hours and 25 minutes.
+<|endoftext|>
+The ratio of 7 apples to 49 dollars holds proportionally. For 8 apples: 8 divided by 7 times 49 equals 56 dollars.
+<|endoftext|>
+Subtracting 3761 from 6985 gives a difference of 3224.
+<|endoftext|>
+Subtracting 34 from 88 gives a difference of 54.
+<|endoftext|>
+11 squared is 11 times 11, which equals 121.
+<|endoftext|>
+Multiplying 758 by 35: we split 35 into its tens component 30 and its units component 5. The first partial product is 758 times 5, or 3790. The second partial product is 758 times 30, or 22740. Their sum, 3790 plus 22740, is 26530.
+<|endoftext|>
+We are adding two durations: 1 hour and 39 minutes and 1 hour and 20 minutes. Converting to minutes: 1 hour and 39 minutes is 99 minutes and 1 hour and 20 minutes is 80 minutes. 99 plus 80 equals 179 minutes. Converting back, 179 minutes is 2 hours and 59 minutes.
+<|endoftext|>
+A triangle has a base of 42 units and a perpendicular height of 55 units. Using the area formula — one half times base times height — we compute one half times 42 times 55 to get 1155 square units.
+<|endoftext|>
+Two durations, 7 hours and 41 minutes and 4 hours and 30 minutes, are added. In minutes: 461 plus 270 = 731. Converted back to hours and minutes, the result is 12 hours and 11 minutes.
+<|endoftext|>
+Given that 5 tiles cost 15 dollars, the cost of 7 tiles is found by proportion. The multiplier is 7 divided by 5. Applying this multiplier to 15 yields 21 dollars.
+<|endoftext|>
+The Euclidean algorithm finds the greatest common divisor of 76 and 92 as follows. 92 divided by 76 gives 1 remainder 16; 76 divided by 16 gives 4 remainder 12; 16 divided by 12 gives 1 remainder 4. The process terminates when the remainder reaches zero, leaving a greatest common divisor of 4.
+<|endoftext|>
+A number is divided by 6 and then 16 is added, producing 25. Subtracting 16 from 25 gives 9. Multiplying 9 by 6 recovers the original number, which is 54.
+<|endoftext|>
+If 10 tiles cost 10 dollars, we find the unit cost by dividing: 10 divided by 10 equals 1 dollar per tile. Scaling up to 12 tiles, we multiply 1 by 12 to get 12 dollars.
+<|endoftext|>
+If 4 tiles cost 3 dollars, we find the unit cost by dividing: 3 divided by 4 equals 0.75 dollars per tile. Scaling up to 6 tiles, we multiply 0.75 by 6 to get 4.50 dollars.
+<|endoftext|>
+To find 10 hours and 35 minutes minus 4 hours and 53 minutes, we convert each duration to minutes and sub directly. 635 minus 293 gives 342 minutes, equivalent to 5 hours and 42 minutes.
+<|endoftext|>
+Consider the product of 576 and 44. We begin by multiplying 576 by 4, the units digit of 44, which gives 2304. Next, we multiply 576 by 40, producing 23040. Combining these partial products, 2304 and 23040 sum to 25344. The result is therefore 25344.
+<|endoftext|>
+We compute 939 + 361 to obtain 1300. Moving on, multiply by 56 to reach 72800.
+<|endoftext|>
+What is 2886 plus 1525? The two numbers, when combined, give a total of 4411.
+<|endoftext|>
+Applying a 60 percent increase to 1796 is equivalent to scaling by a factor of 160/100. Computing 1796 times 160/100 gives 2873.60.
+<|endoftext|>
+We start with 1232 and apply a 80 percent increase. The multiplying factor is 1 plus 80/100, which equals 180/100. Applying this factor to 1232 gives 2217.60.
+<|endoftext|>
+Between 13784 and 26719, the larger value is 26719. It surpasses 13784 by a margin of 12935.
+<|endoftext|>
+A value of 661 is increased by 75 percent. The increase itself is 75 percent of 661, which is 661 times 75/100. Adding this increase to the original value of 661 gives a result of 1156.75.
+<|endoftext|>
+The relationship between quantity and cost is proportional: 11 litres of fuel cost 55/3 dollars. The unit rate is 55/3 divided by 11, which is 5/3 dollars per litre of fuel. For 38 litres of fuel, the total cost is 38 times 5/3, giving 190/3 dollars.
+<|endoftext|>
+Multiplying 692 by 18: we split 18 into its tens component 10 and its units component 8. The first partial product is 692 times 8, or 5536. The second partial product is 692 times 10, or 6920. Their sum, 5536 plus 6920, is 12456.
+<|endoftext|>
+The greatest common divisor of 106 and 104 is 2. This is confirmed by the Euclidean algorithm: 106 divided by 104 gives 1 remainder 2; 104 divided by 2 gives 52 with remainder 0, terminating with the value 2.
+<|endoftext|>
+Two durations, 6 hours and 33 minutes and 2 hours and 15 minutes, are subtracted. In minutes: 393 minus 135 = 258. Converted back to hours and minutes, the result is 4 hours and 18 minutes.
+<|endoftext|>
+Multiplying 281 by 40: the result is 11240.
+<|endoftext|>
+The square root of 9: we ask which number, when multiplied by itself, gives 9. The answer is 3, because 3 squared is 9.
+<|endoftext|>
+What is 8070 plus 3753? The two numbers, when combined, give a total of 11823.
+<|endoftext|>
+The least common multiple of 14 and 69 is calculated via their greatest common divisor. Applying the Euclidean algorithm: 69 divided by 14 gives 4 remainder 13; 14 divided by 13 gives 1 remainder 1; 13 divided by 1 gives 13 with remainder 0. The greatest common divisor is 1. Using the formula LCM = a times b divided by GCD, we get 14 times 69 is 966, and 966 divided by 1 is 966.
+<|endoftext|>
+A person saves 14 dollars every week for 8 weeks. The total accumulated is 14 times 8, which equals 112 dollars. They then spend 34 dollars on a purchase. The remaining savings are 112 minus 34, giving 78 dollars.
+<|endoftext|>
+Two durations, 10 hours and 59 minutes and 5 hours and 49 minutes, are added. In minutes: 659 plus 349 = 1008. Converted back to hours and minutes, the result is 16 hours and 48 minutes.
+<|endoftext|>
+Consider the following. We add 1068 and 256. The computation gives 1324.
+<|endoftext|>
+We verify that 45276 divided by 84 is 539. 84 times 500 is 42000, and 84 times 39 is 3276. Adding 42000 and 3276 gives 45276. The quotient is therefore 539.
+<|endoftext|>
+The ratio of 5 apples to 2.50 dollars holds proportionally. For 10 apples: 10 divided by 5 times 2.50 equals 5 dollars.
+<|endoftext|>
+To compute 17910 divided by 18: an estimate of 900 gives 18 times 900 = 16200. Dividing the shortfall 1710 by 18 yields 95 more. The total quotient is 900 plus 95 = 995.
+<|endoftext|>
+To subtract 1/2 from 1/2, we use the common denominator 2. 1/2 becomes 1/2, and 1/2 becomes 1/2. The difference is 1 minus 1 over 2, giving 0.
+<|endoftext|>
+Finding the least common multiple of 37 and 78: their greatest common divisor is 1 (from the Euclidean algorithm: 78 divided by 37 gives 2 remainder 4; 37 divided by 4 gives 9 remainder 1; 4 divided by 1 gives 4 with remainder 0). The least common multiple is therefore 37 times 78 over 1 equals 2886.
+<|endoftext|>
+To estimate 175 multiplied by 20, we first round 175 to the nearest ten, obtaining 180. Multiplying the rounded value by 20: 180 times 20 equals 3600.
+<|endoftext|>
+952 + 42 is 994. 994 times 44 gives 43736.
+<|endoftext|>
+An unknown value, after being raised by 14 and scaled by 6, equals 168. We undo the scaling first: 168 divided by 6 is 28. We then undo the addition: 28 minus 14 equals 14. The original value is 14.
+<|endoftext|>
+Between 23282 and 67176, the larger value is 67176. It surpasses 23282 by a margin of 43894.
+<|endoftext|>
+What is 5/9 plus 5/9? Both fractions are expressed with a common denominator of 9: 5/9 and 5/9. Adding gives 10/9, which reduces to 10/9.
+<|endoftext|>
+The sum of 9132 and 2826 is found by straightforward addition. Adding 9132 and 2826 together gives 11958.
+<|endoftext|>
+To find the greatest common divisor of 38 and 35, we apply the Euclidean algorithm. We repeatedly divide: 38 divided by 35 gives 1 remainder 3; 35 divided by 3 gives 11 remainder 2; 3 divided by 2 gives 1 remainder 1. The last non-zero remainder is 1, which is therefore the greatest common divisor.
+<|endoftext|>
+To find 551 times 30, we perform the multiplication directly and obtain 16530.
+<|endoftext|>
+Between 42197 and 51576, the larger value is 51576. It surpasses 42197 by a margin of 9379.
+<|endoftext|>
+Finding 25 percent of 1830: the fraction 25/100 of 1830 is computed as 1830 multiplied by 25/100, which equals 457.50.
+<|endoftext|>
+Suppose a car maintains a steady speed of 108 kilometres per hour throughout a journey lasting 1 hours and 15 minutes. Using the formula distance equals speed times time, we compute 108 times 5/4 (since 75 minutes is 5/4 of an hour) to obtain a distance of 135 kilometres.
+<|endoftext|>
+The square root of 441: we ask which number, when multiplied by itself, gives 441. The answer is 21, because 21 squared is 441.
+<|endoftext|>
+To evaluate 12 to the power 4, we multiply 12 by itself four times: 12 times 12 times 12 times 12 equals 20736.
+<|endoftext|>
+What is the least common multiple of 84 and 12? Their greatest common divisor is 12 (84 divided by 12 gives 7 with remainder 0). The least common multiple is 84 times 12 divided by 12, which is 84.
+<|endoftext|>
+The least common multiple of 81 and 25 is calculated via their greatest common divisor. Applying the Euclidean algorithm: 81 divided by 25 gives 3 remainder 6; 25 divided by 6 gives 4 remainder 1; 6 divided by 1 gives 6 with remainder 0. The greatest common divisor is 1. Using the formula LCM = a times b divided by GCD, we get 81 times 25 is 2025, and 2025 divided by 1 is 2025.
+<|endoftext|>
+Adding 7/9 and 5/8: the least common denominator is 72, giving us 56/72 and 45/72. Their sum is 101/72.
+<|endoftext|>
+We compute 75 + 101 to obtain 176. From here, multiply by 30 to reach 5280.
+<|endoftext|>
+What is 260 multiplied by 93? We break the problem into two parts. First, 260 times 3 equals 780. Second, 260 times 90 equals 23400. The final product is 780 plus 23400, which is 24180.
+<|endoftext|>
+Dividing 3783 by 45: 45 times 84 is 3780, which is less than 3783, while 45 times 85 would be 3825, which exceeds 3783. Therefore the quotient is 84, with a remainder of 3.
+<|endoftext|>
+Given that 8 stamps cost 32/3 cents, the cost of 37 stamps is found by proportion. The multiplier is 37 divided by 8. Applying this multiplier to 32/3 yields 148/3 cents.
+<|endoftext|>
+The sum of 2 hours and 41 minutes and 8 hours and 40 minutes is 11 hours and 21 minutes. Working in minutes: 161 plus 520 = 681, and 681 minutes converts to 11 hours and 21 minutes.
+<|endoftext|>
+The relationship between quantity and cost is proportional: 7 pencils cost 17.50 cents. The unit rate is 17.50 divided by 7, which is 2.50 cents per pencil. For 27 pencils, the total cost is 27 times 2.50, giving 67.50 cents.
+<|endoftext|>
+Fraction multiplication: 4 times 2 for the numerator gives 8; 8 times 4 for the denominator gives 32. The fraction 8/32 simplifies to 1/4.
+<|endoftext|>
+To compute 42300 divided by 60: an estimate of 700 gives 60 times 700 = 42000. Dividing the shortfall 300 by 60 yields 5 more. The total quotient is 700 plus 5 = 705.
+<|endoftext|>
+The ratio of 10 kilograms of flour to 20 dollars holds proportionally. For 17 kilograms of flour: 17 divided by 10 times 20 equals 34 dollars.
+<|endoftext|>
+The sum of 7456 and 3168 is found by straightforward addition. Adding 7456 and 3168 together gives 10624.
+<|endoftext|>
+456 - 400 gives 56; adding 25 then gives 81.
+<|endoftext|>
+What is 6 raised to the power 2? Squaring 6 gives 6 times 6, which is 36.
+<|endoftext|>
+A rectangular prism has length 50, width 2, and height 9. Its volume is calculated as length times width times height. Multiplying length by width: 50 times 2 equals 100. Then 100 times the height 9 gives a volume of 900 cubic units.
+<|endoftext|>
+Dividing 18609 by 19: 19 times 979 is 18601, which is less than 18609, while 19 times 980 would be 18620, which exceeds 18609. Therefore the quotient is 979, with a remainder of 8.
+<|endoftext|>
+We compute 795 + 215 to obtain 1010. We then add 140 to reach 1150.
+<|endoftext|>
+We wish to estimate the sum 3885 plus 3995 by rounding each number to the nearest hundred before adding. 3885 rounded to the nearest hundred is 3900. 3995 rounded to the nearest hundred is 4000. Adding the rounded values, 3900 plus 4000 gives an estimate of 7900.
+<|endoftext|>
+When 3023 and 7567 are combined by addition, the total comes to 10590.
+<|endoftext|>
+Subtracting 2/8 from 3/8: with common denominator 8, we compute (3 minus 2) over 8, which simplifies to 1/8.
+<|endoftext|>
+Here is a problem we can solve step by step. We add 7413 and 1725. Which yields 9138.
+<|endoftext|>
+Suppose an unknown number, when multiplied by 8 and increased by 25, equals 185. Working backwards: subtracting 25 from 185 yields 160. Then 160 divided by 8 is 20. The number is 20.
+<|endoftext|>
+702 and 492 are added, yielding 1194. This result is then multiplied by 44, giving 52536.
+<|endoftext|>
+Starting with 73 books and adding 5 more gives a total of 78. After 32 books are given away, the final count is 78 minus 32, which is 46 books.
+<|endoftext|>
+Subtracting 895 from 5449 gives a difference of 4554.
+<|endoftext|>
+A cube with side length 47 has six identical square faces. The area of one face is 47 times 47, which is 2209 square units. The total surface area is 6 times 2209, giving 13254 square units.
+<|endoftext|>
+What is the greatest common divisor of 96 and 6? Applying the Euclidean algorithm: 96 divided by 6 gives 16 with remainder 0. The greatest common divisor is 6.
+<|endoftext|>
